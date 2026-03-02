@@ -1,0 +1,32 @@
+#EXTM3U x-tvg-url="https://iptv-org.github.io"
+
+
+
+#EXTINF:-1 tvg-id="LaLigaHypermotion.es" tvg-logo="https://raw.githubusercontent.com" group-title="DEPORTES", La Liga Hypermotion
+
+https://iptv-org.github.io
+
+
+
+#EXTINF:-1 tvg-id="LaLigaporMovistarPlus.es" tvg-logo="https://raw.githubusercontent.com" group-title="DEPORTES", LaLiga TV por M+
+
+http://93.152.174.144:4000/play/beinlaliga/index.m3u8
+
+
+
+#EXTINF:-1 tvg-id="MovistarPlus.es" tvg-logo="https://raw.githubusercontent.com" group-title="GENERALISTA", Movistar Plus+
+
+https://iptv-org.github.io
+
+
+
+#EXTINF:-1 tvg-id="MLigadeCampeones.es" tvg-logo="https://raw.githubusercontent.com" group-title="DEPORTES", M+ Liga de Campeones
+
+https://iptv-org.github.io
+
+
+
+#EXTINF:-1 tvg-id="MDeportes.es" tvg-logo="https://raw.githubusercontent.com" group-title="DEPORTES", M+ Deportes
+
+https://iptv-org.github.io
+
